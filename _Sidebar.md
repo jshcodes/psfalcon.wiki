@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Installation, Upgrades and Removal](Installation)
+* [Installing psFalcon](Installation)
 
 * __Using psFalcon__
     + [Authenticating](Authentication)
