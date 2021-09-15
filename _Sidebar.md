@@ -17,6 +17,7 @@
     + [goFalcon](https://pkg.go.dev/github.com/crowdstrike/gofalcon) - GoLang
     + [psFalcon](https://github.com/CrowdStrike/psfalcon/wiki) - Powershell
     + [pyFalcon](https://github.com/CrowdStrike/falconpy/wiki) - Python 3
-    > Software Development Kits for integrating your projects with the CrowdStrike API.
+
+    > Integrate your projects with the CrowdStrike API.
 
 ![CrowdStrike Falcon](image/csfalcon.png)
