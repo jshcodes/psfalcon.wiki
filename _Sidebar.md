@@ -14,8 +14,6 @@
     + [Configuration Export and Import](Configuration-Export-and-Import)
 
 * __CrowdStrike SDKs__
-> Integrate your projects with the CrowdStrike API.
-
     + [goFalcon](https://pkg.go.dev/github.com/crowdstrike/gofalcon) - GoLang
     + [psFalcon](https://github.com/CrowdStrike/psfalcon/wiki) - Powershell
     + [pyFalcon](https://github.com/CrowdStrike/falconpy/wiki) - Python 3
