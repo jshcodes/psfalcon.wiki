@@ -3,9 +3,9 @@
 * __Using psFalcon__
     + [Authenticating](Authentication)
     + [Commands](Commands)
+    + [Falcon Query Language](Falcon-Query-Language)
     + [Parameters](Parameters)
     + [Permissions](Permissions)
-    + [Falcon Query Language](Falcon-Query-Language)
 * __Examples__
     + [Basic Scripts](Basic-Scripts)
     + [Code Examples](Code-Examples)
